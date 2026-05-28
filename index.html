@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="color: #6A5ACD;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<u>STUDENT REGISTRATION FORM</u></h1>
+        <form action="" style="background:#6A5ACD; border:  radius 10px;height: 50%;width: 900px; padding: 20px; color: white; font-size: 20px; font-family: Arial, Helvetica, sans-serif;">
+            <label for="First Name">First Name:</label>
+            <input type="text" id="First Name" name="first_name" > &nbsp;&nbsp;&nbsp;&nbsp;(max 30 characters a-z and A-Z)
+            <br>
+            <br>
+            <label for="Last Name">Last Name:</label>
+        <input type="text" id="Last Name" name="last_name" >&nbsp;&nbsp;&nbsp;&nbsp; (max 30 characters a-z and A-Z)
+        <br>
+        <br>
+        <label for="DATE OF BIRTH">Date of Birth:</label>
+        <input type="date" id="DATE OF BIRTH" name="date_of_birth" >
+        <br>
+        <br>
+        <label for="Email ID">Email ID:</label>
+        <input type="email" id="Email ID" name="email" >
+        <br>
+        <br>
+        <label for="Mobile Number">Mobile Number:</label>
+        <input type="tel" id="Mobile Number" name="mobile_number" > &nbsp;&nbsp;&nbsp;&nbsp;(10 digit number)
+        <br>
+        <br>
+        <label for="Gender">Gender:</label>
+        <label for="Male">&nbsp;&nbsp;&nbsp;&nbsp; Male</label>
+        <input type="radio" id="Male" name="gender" value="male">
+        <label for="Female">&nbsp;&nbsp;&nbsp;&nbsp; Female</label>      
+        <input type="radio" id="Female" name="gender" value="female">
+        <label for="Other">&nbsp;&nbsp;&nbsp;&nbsp; Other</label>
+        <input type="radio" id="Other" name="gender" value="other">
+        <br>
+        <br>
+        <label for="Address">Address:</label>
+        <textarea name="address" placeholder="Enter your address" cols="50" rows="4"></textarea>
+        <br>
+        <br>
+        <label for="City">City:</label>
+        <input type="text" id="City" name="city" cols="50" rows="4" placeholder="Enter your city">
+        <br>
+        <br>
+        <label for="PIN CODE">PIN Code:</label>
+        <input type="text" id="PIN CODE" name="pin_code" placeholder="Enter your PIN code">&nbsp;&nbsp;&nbsp;&nbsp;(MAX 30 Characters a-z and A-Z)
+        <br>
+        <br>
+        <label for="State">State:</label>
+        <select name="State" id="State">
+            <option value="Delhi">Delhi</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Bangalore">Bangalore</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Kolkata">Kolkata</option>
+        </select>
+        <br>
+        <br>
+        <label for="HOBBIES">Hobbies: &nbsp;&nbsp;</label>
+        <label for="HOBBIES">Drawing</label>
+        <input type="checkbox" id="HOBBIES" name="hobbies">
+        <label for="HOBBIES">Singing</label>
+        <input type="checkbox" id="HOBBIES" name="hobbies">
+        <label for="HOBBIES">Dancing</label>
+        <input type="checkbox" id="HOBBIES" name="hobbies">
+        <label for="HOBBIES">Sketching</label>
+        <input type="checkbox" id="HOBBIES" name="hobbies">
+        <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<label for="HOBBIES">others</label>
+        <input type="checkbox" id="HOBBIES" name="hobbies">
+        <input type="text" id="others" name="others" placeholder="specify other's">
+        <br>
+        <br>
+        <label for="Qualification">Qualification:</label>
+        <table>
+            <tr>
+                <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sl.No.Examinatiion</th>
+                <th>&nbsp;Board</th>
+                <th>Percentage</th>
+                <th>&nbsp;&nbsp;&nbsp;Year of Passing</th>
+            </tr>
+            <tr>
+                <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Class X</td>
+                <td><input type="text" name="board1" placeholder="Enter board"></td>
+                <td><input type="text" name="percentage1" placeholder="Enter percentage"></td>
+                <td><input type="text" name="year1" placeholder="Enter year of passing"></td>
+            </tr>
+            <tr>
+                <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Class XII</td>
+                <td><input type="text" name="board2" placeholder="Enter board"></td>
+                <td><input type="text" name="percentage2" placeholder="Enter percentage"></td>
+                <td><input type="text" name="year2" placeholder="Enter year of passing"></td>
+            </tr>
+            <tr>
+                <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Graduation</td>
+                <td><input type="text" name="Board3" placeholder="Enter board"></td>
+                <td><input type="text" name="percentage3" placeholder="Enter percentage"></td>
+                <td><input type="text" name="year3" placeholder="Enter year of passing"></td>
+            </tr>
+            <tr>
+                <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Master's</td>
+                <td><input type="text" name="Board4" placeholder="Enter board"></td>
+                <td><input type="text" name="percentage4" placeholder="Enter percentage"></td>
+                <td><input type="text" name="year4" placeholder="Enter year of passing"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <Center>(10 char max)</Center>
+                </td>
+                <td>
+                    <Center>(upto 2 decimal)</Center>
+                </td>
+                <td></td>
+            </tr>
+        </table>
+        
+        <br>
+        <br>
+        <label for="COURSES APPLIED FOR">Courses Applied For:</label>
+        <label for="Courses" >&nbsp;&nbsp;&nbsp;&nbsp;BCA</label>
+        <input type="radio" id="Courses" name="courses" value="BCA">
+        <label for="Courses" >&nbsp;&nbsp;&nbsp;&nbsp;BBA</label>
+        <input type="radio" id="Courses" name="courses" value="BBA">
+        <label for="Courses" >&nbsp;&nbsp;&nbsp;&nbsp;B.Com</label>
+        <input type="radio" id="Courses" name="courses" value="B.Com">
+        <label for="Courses" >&nbsp;&nbsp;&nbsp;&nbsp;B.Sc</label>
+        <input type="radio" id="Courses" name="courses" value="B.Sc">
+        <br>
+        <br>
+        <br>
+        <center>
+            <input type="Submit" value="Submit">
+            <input type="Reset" value="Reset">
+        </center>
+    </form>
+</body>
+</html>
